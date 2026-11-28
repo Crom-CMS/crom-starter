@@ -1,6 +1,6 @@
 # Crom starter
 
-Laravel + [Crom](https://github.com/cedricchetty/Crom) starter project. Create a new site in one command:
+Laravel + [Crom](https://github.com/Crom-CMS/Crom) starter project. Create a new site in one command:
 
 ```bash
 composer create-project crom/starter my-site
@@ -58,4 +58,4 @@ php artisan crom:index           # rebuild content index after hand-edits
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Crom itself is MIT — see the [Crom repository](https://github.com/cedricchetty/Crom).
+MIT. See [LICENSE](LICENSE). Crom itself is MIT — see the [Crom repository](https://github.com/Crom-CMS/Crom).

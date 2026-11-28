@@ -5,11 +5,11 @@
     "description": "Crom starter project: Laravel + Crom CMS ready for composer create-project.",
     "keywords": ["crom", "laravel", "cms", "flat-file"],
     "license": "MIT",
-    "homepage": "https://github.com/cedricchetty/crom-starter",
+    "homepage": "https://github.com/Crom-CMS/crom-starter",
     "support": {
-        "issues": "https://github.com/cedricchetty/Crom/issues",
-        "source": "https://github.com/cedricchetty/crom-starter",
-        "docs": "https://github.com/cedricchetty/Crom#readme"
+        "issues": "https://github.com/Crom-CMS/Crom/issues",
+        "source": "https://github.com/Crom-CMS/crom-starter",
+        "docs": "https://github.com/Crom-CMS/Crom#readme"
     },
     "authors": [
         {
