@@ -3,6 +3,13 @@
 Laravel + [Crom](https://github.com/Crom-CMS/Crom) starter project. Create a new site in one command:
 
 ```bash
+composer global require crom/cli
+crom new my-site
+```
+
+Or:
+
+```bash
 composer create-project crom/starter my-site
 cd my-site
 php artisan crom:make-user
